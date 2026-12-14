@@ -47,7 +47,7 @@ jobs:
           context: .
           load: true
           tags: agentic-owasp:release
-      - uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+      - uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: agentic-owasp:release
           grype-version: v0.120.0
@@ -59,7 +59,7 @@ jobs:
           platforms: linux/arm64
           load: true
           tags: agentic-owasp:release-arm64
-      - uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+      - uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: agentic-owasp:release-arm64
           grype-version: v0.120.0
